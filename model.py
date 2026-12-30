@@ -137,8 +137,12 @@ def mean_absolute_error(y_true, y_pred):
     n = np.shape(y_true)[0]
     return (np.sum(e))/n
 
-# Step 16 - root_mean_squared_error (not yet solved)
-# TODO: implement
+# Step 16 - root_mean_squared_error
+import numpy as np
+
+def root_mean_squared_error(y_true, y_pred):
+    mse = np.mean((y_true - y_pred) ** 2)
+    return float(np.sqrt(mse))
 
 # Step 17 - r_squared (not yet solved)
 # TODO: implement
