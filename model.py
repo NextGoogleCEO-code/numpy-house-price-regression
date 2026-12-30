@@ -130,8 +130,12 @@ def ols_fit(X, y):
 def ols_predict(X, theta):
     return X@theta
 
-# Step 15 - mean_absolute_error (not yet solved)
-# TODO: implement
+# Step 15 - mean_absolute_error
+import math
+def mean_absolute_error(y_true, y_pred):
+    e = np.abs(y_pred-y_true)
+    n = np.shape(y_true)[0]
+    return (np.sum(e))/n
 
 # Step 16 - root_mean_squared_error (not yet solved)
 # TODO: implement
