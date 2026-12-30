@@ -54,8 +54,22 @@ def append_column(X, col):
     New_X = np.column_stack([New_X,col])
     return New_X
 
-# Step 6 - one_hot_encode (not yet solved)
-# TODO: implement
+# Step 6 - one_hot_encode
+def one_hot_encode(labels):
+    import numpy as np
+
+def one_hot_encode(labels: np.ndarray) -> np.ndarray:
+    categories = np.unique(labels)
+
+    indices = np.searchsorted(categories, labels)
+
+    N = len(labels)
+    C = len(categories)
+
+    result = np.zeros((N, C), dtype=float)
+    result[np.arange(N), indices] = 1.0
+
+    return result
 
 # Step 7 - fit_standardizer (not yet solved)
 # TODO: implement
